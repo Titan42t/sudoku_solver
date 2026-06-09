@@ -1,0 +1,26 @@
+// Pre complete sudoku
+sudoku[1][4] = 4;
+sudoku[2][2] = 2;
+sudoku[2][6] = 1;
+sudoku[2][7] = 9;
+sudoku[3][1] = 9;
+sudoku[3][2] = 7;
+sudoku[3][5] = 8;
+sudoku[4][2] = 3;
+sudoku[4][3] = 1;
+sudoku[4][6] = 5;
+sudoku[4][8] = 7;
+sudoku[4][9] = 9;
+sudoku[5][4] = 7;
+sudoku[5][5] = 2;
+sudoku[6][4] = 1;
+sudoku[6][7] = 6;
+sudoku[7][1] = 5;
+sudoku[7][3] = 7;
+sudoku[7][6] = 8;
+sudoku[7][8] = 6;
+sudoku[8][1] = 8;
+sudoku[8][9] = 4;
+sudoku[9][4] = 6;
+sudoku[9][7] = 3;
+sudoku[9][9] = 5;
